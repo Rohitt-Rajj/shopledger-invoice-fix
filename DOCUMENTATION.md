@@ -31,7 +31,7 @@ That shared calculation resolves GST from each item’s HSN, apportions a cart c
 - `test/invoice.test.js`: Added two tests. One checks mixed 5% and 18% HSN slabs without a coupon. The other checks a `FLAT50` coupon, discount-before-tax totals, line tax, and rendered invoice output.
 
 ## 6. Test Evidence
-
+![Tests passing after the fix](images/tests-passing.png)
 Before the fix, the tests failed against the original invoice calculation:
 
 ```text
